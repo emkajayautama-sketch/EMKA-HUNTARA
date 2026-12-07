@@ -1,0 +1,6 @@
+{
+  "name": "CV. EMKA UTAMA Huntara Nagekeo",
+  "description": "Aplikasi Dokumentasi dan Pencairan Huntara CV. EMKA UTAMA Kabupaten Nagekeo (59 Unit)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
